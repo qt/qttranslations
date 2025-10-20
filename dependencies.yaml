@@ -1,4 +1,4 @@
 dependencies:
   ../tqtc-qttools:
-    ref: 7564c3ac33c10b9638710501a7de284e9866a112
+    ref: 9a4dc5d401e3227df7e817004d6f1d17b325f56d
     required: true
