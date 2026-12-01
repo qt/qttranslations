@@ -1,4 +1,4 @@
 dependencies:
   ../qttools:
-    ref: e7199c05e15d4bcca1d6a4a0723876768f05d9c8
+    ref: c77b116d554764e45670b607545468744e442e02
     required: true
